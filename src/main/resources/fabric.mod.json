@@ -1,0 +1,20 @@
+﻿{
+  "schemaVersion": 1,
+  "id": "ec3",
+  "version": "1.0.0",
+  "name": "EC3",
+  "description": "EC3 control panel client (no casino).",
+  "authors": ["EC3"],
+  "environment": "client",
+  "license": "ARR",
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": "~26.3",
+    "fabric-api": "*"
+  },
+  "entrypoints": {
+    "client": [
+      "net.fc.ec3.EC3Mod"
+    ]
+  }
+}
